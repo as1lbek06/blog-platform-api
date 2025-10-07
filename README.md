@@ -318,9 +318,6 @@ railway deploy
 - `npm install --production`
 - PM2 bilan ishga tushiring: `pm2 start src/server.js`
 
-## Muallif
-
-Blog Platform Development Team
 
 ---
 
